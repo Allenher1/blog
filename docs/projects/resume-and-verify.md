@@ -3,11 +3,19 @@ title: "70 项只通过 15 项，Agent 怎么就交付了？"
 date: "2026-12-28"
 description: "一次长程任务提前收尾的复盘。沿着摘要、工具权限和调度记录，找出恢复原会话后还需要的三道检查。"
 order: 5
+unlisted: true
+search: false
+head:
+  - - meta
+    - name: robots
+      content: "noindex,follow"
 ---
 
 # 70 项只通过 15 项，Agent 怎么就交付了？
 
-[项目实践](./)　·　2026-12-28　·　Agent 上下文工程 ⑤
+[项目实践](./)　·　2026-12-28　·　专题存档
+
+> 此处保留原文。完整复盘见[「如何发现提前交付并安排补做？」](./long-running-agent.md#delivery)
 
 一次游戏开发任务有 6 小时预算。第 65 分钟，Android 安装包已经生成，70 项试玩只通过 15 项。Agent 交出一个候选包，进程正常退出，调度器没有再安排补做。
 

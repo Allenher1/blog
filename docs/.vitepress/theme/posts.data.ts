@@ -8,7 +8,7 @@ export { data }
 export default createContentLoader(['notes/**/*.md', 'projects/**/*.md', 'devlog/**/*.md'], {
   transform(pages) {
     return pages
-      .filter(({ url }) => !url.endsWith('/'))
+      .filter(({ url, frontmatter }) => !url.endsWith('/') && frontmatter.unlisted !== true)
       .map(({ url, frontmatter: f }) => {
         if (!f.title || !/^\d{4}-\d{2}-\d{2}$/.test(f.date)) {
           throw new Error(url + ' 需要 title 和 date，日期格式为 "YYYY-MM-DD"')

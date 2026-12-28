@@ -3,11 +3,19 @@ title: "四份源码争 16,000 个字符，谁该多拿一点？"
 date: "2026-12-28"
 description: "从一次四文件读取出发，手算上下文压力、二次衰减和共享额度，解释模型、调度器与内容选择器各自决定了什么。"
 order: 13
+unlisted: true
+search: false
+head:
+  - - meta
+    - name: robots
+      content: "noindex,follow"
 ---
 
 # 四份源码争 16,000 个字符，谁该多拿一点？
 
-[技术笔记](./)　·　2026-12-28　·　Agent 上下文实验 ②
+[技术笔记](./)　·　2026-12-28　·　专题存档
+
+> 此处保留原文。完整复盘见[「同一轮四份源码如何分配额度？」](../projects/context-evaluation.md#budget)
 
 「动态预算到底靠规则，还是再找一个模型来判断？」
 

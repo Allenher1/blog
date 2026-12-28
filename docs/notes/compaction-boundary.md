@@ -3,11 +3,19 @@ title: "百万 Token 的窗口，为什么在 25 万就开始压缩？"
 date: "2026-12-28"
 description: "拆开触发阈值、近期保留量和单次输出上限，再用一组工具消息手算压缩切点。"
 order: 7
+unlisted: true
+search: false
+head:
+  - - meta
+    - name: robots
+      content: "noindex,follow"
 ---
 
 # 百万 Token 的窗口，为什么在 25 万就开始压缩？
 
-[技术笔记](./)　·　2026-12-28　·　Agent 上下文工程 ③
+[技术笔记](./)　·　2026-12-28　·　专题存档
+
+> 此处保留原文。完整复盘见[「压缩阈值和切点怎样影响交接？」](../projects/long-running-agent.md#compaction)
 
 我在同一个项目里找到了三个版本的答案。早期设计写着「约 28 万」，后来的测试在 20 万附近判断是否压缩，按仓库里的模型定义算出来却是 248,576。
 

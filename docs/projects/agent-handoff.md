@@ -3,11 +3,19 @@ title: "摘要写着「已经测过」，Agent 还要查什么？"
 date: "2026-12-28"
 description: "把任务约束、磁盘事实与模型判断拆开，动手重建一份压缩后的交接记录，并处理摘要服务失败。"
 order: 6
+unlisted: true
+search: false
+head:
+  - - meta
+    - name: robots
+      content: "noindex,follow"
 ---
 
 # 摘要写着「已经测过」，Agent 还要查什么？
 
-[项目实践](./)　·　2026-12-28　·　Agent 上下文工程 ④
+[项目实践](./)　·　2026-12-28　·　专题存档
+
+> 此处保留原文。完整复盘见[「哪些要求必须从原件重新提取？」](./long-running-agent.md#handoff)
 
 「安装包已经构建，试玩完成，接下来准备交付。」
 

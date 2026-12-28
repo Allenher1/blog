@@ -3,11 +3,19 @@ title: "一段编译日志，要让 Agent 读多少遍？"
 date: "2026-12-28"
 description: "沿着一次构建报错，比较工具返回时裁剪和每轮改写历史的区别，再算一笔前缀缓存的账。"
 order: 9
+unlisted: true
+search: false
+head:
+  - - meta
+    - name: robots
+      content: "noindex,follow"
 ---
 
 # 一段编译日志，要让 Agent 读多少遍？
 
-[技术笔记](./)　·　2026-12-28　·　Agent 上下文工程 ①
+[技术笔记](./)　·　2026-12-28　·　专题存档
+
+> 此处保留原文。完整复盘见[「日志在哪一步丢掉了关键报错？」](../projects/long-running-agent.md#logs)
 
 构建失败后，Agent 从日志末尾找到了缺失的资源，改了文件，又跑了测试。问题解决了。十轮之后，它已经在检查结算界面，**那段编译日志还跟着请求一起发吗？**
 
